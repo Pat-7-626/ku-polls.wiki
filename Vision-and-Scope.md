@@ -27,7 +27,7 @@ To create a Django web interface for conducting polls and surveys used only with
 | KU Poll and Survey Participants | - Participate in KU polls and surveys. |
 || - See the responses of the polls and surveys they have participated in. |
 
-## Vision Statement
+## Vision
 This product was built to be a web interface designed for creating, managing, responding to, and seeing the results of polls and surveys. It is only used by the KU community members.
 
 ## Scope
