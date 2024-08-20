@@ -3,7 +3,7 @@
 
 ***
 
-## Project Background
+# Project Background
 Polls and surveys are often required by KU staff and students and are normally used only within the KU community. A poll is a method used to gather opinions, preferences, decisions, and feedback from a group of people. Polls have various types, including:
 - **Single-Choice Polls**: respondents can only select one option from a list.
 - **Multiple-Choice Polls**: respondents can select multiple options from a list.
@@ -16,10 +16,10 @@ There are existing platforms for creating and managing polls and surveys, includ
 - **SurveyMonkey**: is similar to Google Form but with better formatting and design options. It is a commercial product with limits on free forms.
 - **Microsoft Forms**: has basic survey and poll options. it is more limited in features compared to Google Forms SurveyMonkey and but integrates well with other Microsoft products.
 
-### Objectives
+## Objectives
 To create a Django web interface for conducting polls and surveys used only within the KU community called “KU Polls”.
 
-### Stakeholders and their Goals
+## Stakeholders and their Goals
 | Stakeholders | Goals                                     |
 |:------------|:--------------------------------------------------|
 | KU Poll and Survey Creators | - Query preferences or opinions of the KU community members through polls and surveys. |
@@ -27,10 +27,14 @@ To create a Django web interface for conducting polls and surveys used only with
 | KU Poll and Survey Participants | - Participate in KU polls and surveys. |
 || - See the responses of the polls and surveys they have participated in. |
 
-## Vision
-This product was built to be a web interface designed for creating, managing, responding to, and seeing the results of polls and surveys. It is only used by the KU community members.
+***
 
-## Scope
+# Vision
+This product was built to be a web interface designed for creating, managing, responding to, and seeing the results of polls and surveys, exclusively for the KU community.
+
+***
+
+# Scope
 
 ### In Scope
 rtyuio
@@ -38,20 +42,32 @@ rtyuio
 ### Out of Scope (Features that will not be developed)
 tyuiop
 
-## List of Features
+***
+
+# List of Features
 weryjk
 
-## Additional Detail
+***
+
+# Additional Detail
 weryjk
 
-## Risks
+***
+
+# Risks
 tyuiop[
 
-## Constraints
+***
+
+# Constraints
 tyuiop
 
-## Alternative Solutions
+***
+
+# Alternative Solutions
 eryj
 
-## Optional Features For Staged Release
+***
+
+# Optional Features For Staged Release
 eryu
