@@ -74,11 +74,6 @@ tyuiop[
 
 ***
 
-# Constraints
-tyuiop
-
-***
-
 # Alternative Solutions
 eryj
 
