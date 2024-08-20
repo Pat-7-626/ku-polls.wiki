@@ -3,28 +3,32 @@
 
 ***
 
-# Problem Statement
-
 ## Project Background
 Polls and surveys are often required by KU staff and students and are normally used only within the KU community. A poll is a method used to gather opinions, preferences, decisions, and feedback from a group of people. Polls have various types, including:
-- Single-Choice Polls
-- Multiple-Choice Polls
-- Rating Polls
-- Ranked Choice Polls
-- Open-Ended Polls
+- **Single-Choice Polls**: respondents can only select one option from a list.
+- **Multiple-Choice Polls**: respondents can select multiple options from a list.
+- **Rating Polls**: respondents rate options on a scale, usually from 1 to 5.
+- **Ranked Choice Polls**: respondents rank options in order of preference.
+- **Open-Ended Polls**: respondents provide their answers in a free-text format.
 
 There are existing platforms for creating and managing polls and surveys, including:
-- Google Forms
-- SurveyMonkey
-- Microsoft Forms
-- Qualtrics
-- Zoho Survey 
+- **Google Forms**: has many types of polls, free and easy to use, and integrates seamlessly with Google Drive.
+- **SurveyMonkey**: is similar to Google Form but with better formatting and design options. It is a commercial product with limits on free forms.
+- **Microsoft Forms**: has basic survey and poll options. it is more limited in features compared to Google Forms SurveyMonkey and but integrates well with other Microsoft products.
 
 ### Objectives
-(write later)
+To create a Django web interface for conducting polls and surveys used only within the KU community called “KU Polls”.
 
 ### Stakeholders and their Goals
-(write later)
+| Stakeholders | Goals                                     |
+|:------------|:--------------------------------------------------|
+| KU Poll and Survey Creators | - Query preferences or opinions of the KU community members through polls and surveys. |
+|| - See the responses of the polls and surveys they have participated in. |
+| KU Poll and Survey Participants | - Participate in KU polls and surveys. |
+|| - See the responses of the polls and surveys they have participated in. |
+
+## Vision Statement
+This product was built to be a web interface designed for creating, managing, responding to, and seeing the results of polls and surveys. It is only used by the KU community members.
 
 ## Scope
 
@@ -34,24 +38,17 @@ rtyuio
 ### Out of Scope (Features that will not be developed)
 tyuiop
 
-## Risks
-tyuiop[
-
-## Constraints
-tyuiop
-
-***
-
-# Vision of the Solution
-
-## Vision Statement
-wer
-
 ## List of Features
 weryjk
 
 ## Additional Detail
 weryjk
+
+## Risks
+tyuiop[
+
+## Constraints
+tyuiop
 
 ## Alternative Solutions
 eryj
