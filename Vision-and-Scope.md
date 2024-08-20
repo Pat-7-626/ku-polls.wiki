@@ -42,12 +42,12 @@ This product was built to be a web interface designed for creating, managing, re
  - **Poll and Survey Management**: KU Poll and Survey Creators manage polls and surveys, including specifying a polling period (Optional).
  - **Poll and Survey Response**: KU Poll and Survey Participants respond and edit their response to polls and surveys during the polling period.
  - **Poll and Survey Viewing**: Every user can view the responses to the publicly available polls and surveys, KU Poll and Survey Creators can also view the responses to the polls and surveys they have created, and KU Poll and Survey Participants can also view the responses to the polls and surveys they have participated.
- - **User Authentication and Authorization**: 
- - **Data Privacy and Security**: 
+ - **User Authorization**: Only KU users can create, manage, and respond to polls and surveys.
+ - **Data Privacy and Security**: Non-KU users can't view the responses to the privately available polls and surveys.
 
 ## Out of Scope (will not be developed)
- - Integration with existing KU systems
- - Advanced Response Analyzation
+ - **Integration with existing KU systems**
+ - **Advanced Response Analyzation**
 
 ***
 
