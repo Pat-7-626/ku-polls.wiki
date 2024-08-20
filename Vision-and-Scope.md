@@ -5,8 +5,8 @@
 
 # Project Background
 Polls and surveys are often required by KU staff and students and are normally used only within the KU community. A poll is a method used to gather opinions, preferences, decisions, and feedback from a group of people. Polls have various types, including:
-- **Single-Choice Polls**: Respondents can only select one option from a list.
-- **Multiple-Choice Polls**: Respondents can select multiple options from a list.
+- **Single-Choice Polls**: Respondents only select one option from a list of answers.
+- **Multiple-Choice Polls**: Respondents can select multiple options from a list of answers.
 - **Rating Polls**: Respondents rate options on a scale, usually from 1 to 5.
 - **Ranked Choice Polls**: Respondents rank options in order of preference.
 - **Open-Ended Polls**: Respondents provide their answers in a free-text format.
@@ -24,8 +24,8 @@ To create a Django web interface named “KU Polls” for conducting polls and s
 |:-------------|:------|
 | KU Poll and Survey Creators | - Query preferences or opinions of the KU community members through creating polls and surveys. |
 || - View the responses to the publicly available polls and surveys and the polls and surveys they have created. |
-| KU Poll and Survey Participants | - Participate in KU polls and surveys. |
-|| - View the responses to the publicly available polls and surveys and the polls and surveys they have participated. |
+| KU Poll and Survey Participants | - Participate in KU polls and surveys by responding. |
+|| - View the responses to the publicly available polls and surveys and the polls and surveys they have participated in. |
 | Non-KU Users| - View the responses to the publicly available polls and surveys. |
 
 ***
@@ -39,9 +39,9 @@ This product was built to be a web interface designed for creating, managing, re
 
 ## In Scope
  - **Poll and Survey Creation**: KU Poll and Survey Creators create polls and surveys.
- - **Poll and Survey Management**: KU Poll and Survey Creators manage polls and surveys, including specifying a polling period (Optional).
- - **Poll and Survey Response**: KU Poll and Survey Participants respond and edit their response to polls and surveys during the polling period.
- - **Poll and Survey Viewing**: Every user can view the responses to the publicly available polls and surveys, KU Poll and Survey Creators can also view the responses to the polls and surveys they have created, and KU Poll and Survey Participants can also view the responses to the polls and surveys they have participated.
+ - **Poll and Survey Management**: KU Poll and Survey Creators manage polls and surveys, including specifying a polling period (Optional) and editing their polls and surveys.
+ - **Poll and Survey Response**: KU Poll and Survey Participants respond and change their responses to polls and surveys during their polling period.
+ - **Poll and Survey Viewing**: Every user can view the responses to the publicly available polls and surveys, KU Poll and Survey Creators can also view the responses to the polls and surveys they have created, and KU Poll and Survey Participants can also view the responses to the polls and surveys they have participated in.
  - **User Authorization**: Only KU users can create, manage, and respond to polls and surveys.
  - **Data Privacy and Security**: Non-KU users can't view the responses to the privately available polls and surveys.
 
@@ -52,7 +52,15 @@ This product was built to be a web interface designed for creating, managing, re
 ***
 
 # List of Features
-weryjk
+1. The type of polls and surveys available in the product is Single-Choice Polls.
+2. KU Poll and Survey Creators can create, edit, and set a polling period (Optional) for polls and surveys.
+3. KU Poll and Survey Participants can respond and change their responses to KU polls and surveys during their polling period.
+4. Every user (KU Poll and Survey Creators, KU Poll and Survey Participants, and Non-KU Users) can view the responses to the publicly available polls and surveys.
+5. KU Poll and Survey Creators can view the responses to the polls and surveys they have created.
+6. KU Poll and Survey Participants can view the responses to the polls and surveys they have participated in.
+7. Responses or changes to responses of polls and surveys are not allowed after their end date.
+8. Polls and surveys are not allowed to be viewed before their start date.
+9. Only KU users can participate in Poll and Survey Creation, Poll and Survey Management, and Poll and Survey Response.
 
 ***
 
