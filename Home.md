@@ -1,7 +1,6 @@
 # KU Polls Project
 ##### by Pattharamon Dumrongkittikule 6610545472
----
-
+***
 ## [Vision and Scope](https://github.com/Pat-7-626/ku-polls/wiki/Vision-and-Scope)
 
 ## [Requirements](https://github.com/Pat-7-626/ku-polls/wiki/Requirements)
