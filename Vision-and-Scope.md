@@ -22,10 +22,11 @@ To create a Django web interface for conducting polls and surveys used only with
 ## Stakeholders and their Goals
 | Stakeholders | Goals                                     |
 |:------------|:--------------------------------------------------|
-| KU Poll and Survey Creators | - Query preferences or opinions of the KU community members through polls and surveys. |
-|| - See the responses of the polls and surveys they have participated in. |
+| KU Poll and Survey Creators | - Query preferences or opinions of the KU community members through creating polls and surveys. |
+|| - View the responses to the publicly available polls and surveys and the polls and surveys they have created. |
 | KU Poll and Survey Participants | - Participate in KU polls and surveys. |
-|| - See the responses of the polls and surveys they have participated in. |
+|| - View the responses to the publicly available polls and surveys and the polls and surveys they have participated. |
+| Non-KU Users| - View the responses to the publicly available polls and surveys. |
 
 ***
 
@@ -37,7 +38,12 @@ This product was built to be a web interface designed for creating, managing, re
 # Scope
 
 ### In Scope
-rtyuio
+ - Poll and Survey Creation
+ - Poll and Survey Management
+ - Poll and Survey Response
+ - Poll and Survey Viewing
+ - User Authentication and Authorization
+ - 
 
 ### Out of Scope (Features that will not be developed)
 tyuiop
