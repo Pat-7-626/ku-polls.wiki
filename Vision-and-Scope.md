@@ -6,15 +6,25 @@
 # Problem Statement
 
 ## Project Background
-A poll is a method used to gather opinions, preferences, decisions, and feedback from a group of people. There are many types of polls, such as Single-Choice Polls, Multiple-Choice Polls, Rating Polls, Ranked Choice Polls, Open-Ended Polls, and etc.
+Polls and surveys are often required by KU staff and students and are normally used only within the KU community. A poll is a method used to gather opinions, preferences, decisions, and feedback from a group of people. Polls have various types, including:
+- Single-Choice Polls
+- Multiple-Choice Polls
+- Rating Polls
+- Ranked Choice Polls
+- Open-Ended Polls
 
-Polls are often required by KU staff and students and are normally used only within the KU community.
+There are existing platforms for creating and managing polls and surveys, including:
+- Google Forms
+- SurveyMonkey
+- Microsoft Forms
+- Qualtrics
+- Zoho Survey 
 
 ### Objectives
-asdfghj
+(write later)
 
 ### Stakeholders and their Goals
-dfhj
+(write later)
 
 ## Scope
 
