@@ -17,7 +17,7 @@ There are existing platforms for creating and managing polls and surveys, includ
 - **Microsoft Forms**: Provide basic survey and poll options. It is more limited in features compared to Google Forms SurveyMonkey and but integrates well with other Microsoft products.
 
 ## Objectives
-To create a Django web interface named “KU Polls” for conducting polls and surveys, exclusively for the KU community.
+To create a Django web application named “KU Polls” for conducting polls and surveys, exclusively for the KU community.
 
 ## Stakeholders and their Goals
 | Stakeholders | Goals |
@@ -31,7 +31,7 @@ To create a Django web interface named “KU Polls” for conducting polls and s
 ***
 
 # Vision
-This product was built to be a web interface designed for creating, managing, responding to, and seeing the results of polls and surveys, exclusively for the KU community.
+This product was built to be a web application designed for creating, managing, responding to, and seeing the results of polls and surveys, exclusively for the KU community.
 
 ***
 
