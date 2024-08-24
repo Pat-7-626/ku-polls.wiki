@@ -1,3 +1,5 @@
+***
+
 ##### Author: Pattharamon Dumrongkittikule 6610545472  
 ##### Revised: 25-08-2024
 
@@ -52,29 +54,29 @@ This product was built to be a web application designed for creating, managing, 
 ***
 
 # List of Features
-1. The type of polls and surveys available in the product is Single-Choice Polls.
-2. KU Poll and Survey Creators can create, edit, and set a polling period (Optional) for polls and surveys.
-3. KU Poll and Survey Participants can respond and change their responses to KU polls and surveys during their polling period.
-4. Every user (KU Poll and Survey Creators, KU Poll and Survey Participants, and Non-KU Users) can view the responses to the publicly available polls and surveys.
-5. KU Poll and Survey Creators can view the responses to the polls and surveys they have created.
-6. KU Poll and Survey Participants can view the responses to the polls and surveys they have participated in.
-7. Responses or changes to responses of polls and surveys are not allowed after their end date.
-8. Polls and surveys are not allowed to be viewed before their start date.
-9. Only KU users can participate in Poll and Survey Creation, Poll and Survey Management, and Poll and Survey Response.
+- The type of polls and surveys available in the product is Single-Choice Polls.
+- KU Poll and Survey Creators can create, edit, and set a polling period (Optional) for polls and surveys.
+- KU Poll and Survey Participants can respond and change their responses to KU polls and surveys during their polling period.
+- Every user (KU Poll and Survey Creators, KU Poll and Survey Participants, and Non-KU Users) can view the responses to the publicly available polls and surveys.
+- KU Poll and Survey Creators can view the responses to the polls and surveys they have created.
+- KU Poll and Survey Participants can view the responses to the polls and surveys they have participated in.
+- Responses or changes to responses of polls and surveys are not allowed after their end date.
+- Polls and surveys are not allowed to be viewed before their start date.
+- Only KU users can participate in Poll and Survey Creation, Poll and Survey Management, and Poll and Survey Response.
 
 ***
 
 # Additional Detail
-1. A polling period is optional, each poll and survey can have a specific start and end date. If the start date is not specified, the poll immediately opens. If the end date is not specified, the poll remains open.
-2. Polls and surveys are not visible before their start date.
-2. Responding or modifying an existing response to polls and surveys is not allowed after their end date.
-3. Polls and surveys and their results can be viewed even after their end date.
+- A polling period is optional, each poll and survey can have a specific start and end date. If the start date is not specified, the poll immediately opens. If the end date is not specified, the poll remains open.
+- Polls and surveys are not visible before their start date.
+- Responding or modifying an existing response to polls and surveys is not allowed after their end date.
+- Polls and surveys and their results can be viewed even after their end date.
 
 ***
 
 # Risks
-1. Must ensure that the results of polls and surveys are accurate.
-2. Must ensure that only KU users can create, respond, and edit responses.
+- Must ensure that the results of polls and surveys are accurate.
+- Must ensure that only KU users can create, respond, and edit responses.
 
 ***
 
@@ -84,5 +86,7 @@ There are various free and paid applications for creating and managing polls and
 ***
 
 # Optional Features For Staged Release
-1. Adding more types of polls and surveys, for example, Multiple-Choice Polls, Rating Polls, and Open-Ended Polls.
-2. Use OAuth for authentication as an alternative.
+- Adding more types of polls and surveys, for example, Multiple-Choice Polls, Rating Polls, and Open-Ended Polls.
+- Use OAuth for authentication as an alternative.
+
+***
