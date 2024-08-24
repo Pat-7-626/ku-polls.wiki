@@ -1,3 +1,5 @@
+***
+
 # KU Polls Project
 ##### by Pattharamon Dumrongkittikule 6610545472
 
@@ -18,3 +20,5 @@ This product was built to be a web interface designed for creating, managing, re
 
 ## Iterations
 - [Iteration 1 Plan](https://github.com/Pat-7-626/ku-polls/wiki/Iteration-1-Plan)
+
+***
