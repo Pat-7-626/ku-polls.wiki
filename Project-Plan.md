@@ -65,9 +65,10 @@ Each iteration has a period of one week, starting on each Monday and ending on e
 |           | - A detail page for each poll and survey displaying questions and lists of choices in the application. |
 |           | - KU-Users can submit a vote on each question in the application. The selection is counted toward the total. |
 |           | - Questions, responses, and vote counts are saved in the database. |
+|           | - Applying the start date setting. |
 |     2     | - Applying page styling. |
 |           | - Separate sensitive configuration data from the source code.|
-|           | - Applying a polling period (Optional) setting. |
+|           | - Applying the polling period (Optional) setting. |
 |           | - Improved Navigation. Users can navigate between pages without voting or using a browser's back button. |
 |           | - Unit tests and code coverage are run automatically when new code is pushed to GitHub. |
 |     3     | - Adding authentication to vote. Users must authenticate (log in) to submit their choices. |
@@ -90,6 +91,7 @@ Each iteration has a period of one week, starting on each Monday and ending on e
 |     2     | - Navigation links allow access to any page without using a browser's back button. |
 |           | - Users can view results without voting. |
 |           | - Sensitive configuration parameters and secrets can be modified without changing the source code. |
+|           | - The polling period setting works. |
 |     3     | - Revised domain class model that includes users and votes owned by each user is recorded on the Project Wiki. |
 |           | - Username-password authentication works. |
 |           | - Users are required to authenticate to vote. |
