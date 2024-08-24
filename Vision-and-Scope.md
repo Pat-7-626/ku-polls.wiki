@@ -87,6 +87,7 @@ There are various free and paid applications for creating and managing polls and
 
 # Optional Features For Staged Release
 - Adding more types of polls and surveys, for example, Multiple-Choice Polls, Rating Polls, and Open-Ended Polls.
+- KU Users can create a group of polls and surveys.
 - Use OAuth for authentication as an alternative.
 
 ***
