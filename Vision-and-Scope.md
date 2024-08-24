@@ -73,7 +73,8 @@ This product was built to be a web interface designed for creating, managing, re
 ***
 
 # Risks
-tyuiop[
+1. Must ensure that the results of polls and surveys are accurate.
+2. Must ensure that only KU users can create, respond, and edit responses.
 
 ***
 
