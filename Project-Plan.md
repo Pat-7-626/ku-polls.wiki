@@ -16,7 +16,7 @@ The development will use an iterative process with 4 iterations. Each iteration 
 ***
 
 # Project Documents
-Project documents are stored in the [Project Wiki]((https://github.com/Pat-7-626/ku-polls/wiki)) on Github.
+Project documents are stored in the [Project Wiki](https://github.com/Pat-7-626/ku-polls/wiki) on GitHub.
 
 Project documents include:
 - [[Project Plan]]
