@@ -39,7 +39,7 @@ This product was built to be a web interface designed for creating, managing, re
 
 ## In Scope
  - **Poll and Survey Creation**: KU Poll and Survey Creators create polls and surveys.
- - **Poll and Survey Management**: KU Poll and Survey Creators manage polls and surveys, including specifying a polling period (Optional) and editing their polls and surveys.
+ - **Poll and Survey Management**: KU Poll and Survey Creators manage polls and surveys, specify a polling period (Optional), and edit their polls and surveys.
  - **Poll and Survey Response**: KU Poll and Survey Participants respond and change their responses to polls and surveys during their polling period.
  - **Poll and Survey Viewing**: Every user can view the responses to the publicly available polls and surveys, KU Poll and Survey Creators can also view the responses to the polls and surveys they have created, and KU Poll and Survey Participants can also view the responses to the polls and surveys they have participated in.
  - **User Authorization**: Only KU users can create, manage, and respond to polls and surveys.
@@ -65,7 +65,10 @@ This product was built to be a web interface designed for creating, managing, re
 ***
 
 # Additional Detail
-weryjk
+1. A polling period is optional, each poll and survey can have a specific start and end date. If the start date is not specified, the poll immediately opens. If the end date is not specified, the poll remains open.
+2. Polls and surveys are not visible before their start date.
+2. Responding or modifying an existing response to polls and surveys is not allowed after their end date.
+3. Polls and surveys and their results can be viewed even after their end date.
 
 ***
 
@@ -75,9 +78,10 @@ tyuiop[
 ***
 
 # Alternative Solutions
-eryj
+There are various free and paid applications for creating and managing polls and surveys as described in the Project Background.
 
 ***
 
 # Optional Features For Staged Release
-eryu
+1. Adding more types of polls and surveys, for example, Multiple-Choice Polls, Rating Polls, and Open-Ended Polls.
+2. Use OAuth for authentication as an alternative.
