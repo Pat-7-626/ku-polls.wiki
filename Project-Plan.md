@@ -18,21 +18,43 @@ The development will use an iterative process with 4 iterations. Each iteration 
 # Project Documents
 Project documents are stored in the [Project Wiki](https://github.com/Pat-7-626/ku-polls/wiki) on GitHub.
 
-Project documents include:
+## Project documents
 - [[Project Plan]]
 - [[Requirements]]
-- [[Vision and Scope]] statement
+- [[Vision and Scope]]
 - Iteration Plan for each iteration
 - Summary of Retrospectives
-- Software design documents
+- Software Design Documents
+
+Tasks and other work for each iteration are recorded in the GitHub Project attached to the repository. The GitHub Project contains a Task Board for each iteration. The GitHub issue tracker is used to record defects and other issues. 
 
 ***
 
 # Workflow
+Each iteration has a period of one week, starting on each Monday and ending on each Sunday.
+
+- The Vision, Project Plan, and Requirements are reviewed and updated at the start of each iteration.
+- A goal, major work, and milestone(s) of each iteration are defined and recorded in the Iteration Plan.
+- For new features to be added, the application design is reviewed and revised (if needed). 
+- The Iteration Plan, including the goal, milestone(s), and major work, is added to the Project Wiki.
+- Tasks are defined and written in the Project Backlog on GitHub.
+- A GitHub Task Board for each iteration is created to track work in that iteration.
+- GitHub Flow is used to manage code. 
+  - For each iteration, a new branch is created from `main` and their work is committed to that branch.
+  - At the end of each iteration, a Pull Request is opened to initiate a final review after the work is tested.  
+  - When the work is satisfactory, the branch is merged into `main` and the Pull Request is closed.
+- Defects and other issues are recorded in a GitHub Issue Tracker.
 
 ***
 
 # Technology and Tools
+- The application is written in Java using the Play web framework.
+- Bitbucket for source code management, issue tracking, and automated testing.
+- Github Wiki for project documents.
+- Github Project for backlog, task planning, and iteration task boards.
+- Eclipse IDE for coding and running tests.
+- Line mobile app for chatting, ordering coffee and food, playing games.
+
 
 ***
 
