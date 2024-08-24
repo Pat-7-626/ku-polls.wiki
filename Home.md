@@ -17,4 +17,4 @@ This product was built to be a web interface designed for creating, managing, re
 ### [Project Plan](https://github.com/Pat-7-626/ku-polls/wiki/Project-Plan)
 
 ## Iterations
-- [Iteration 1 Plan]()
+- [Iteration 1 Plan](https://github.com/Pat-7-626/ku-polls/wiki/Iteration-1-Plan)
