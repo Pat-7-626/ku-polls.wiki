@@ -24,9 +24,9 @@ To create a Django web application named “KU Polls” for conducting polls and
 ## Stakeholders and their Goals
 | Stakeholders | Goals |
 |:-------------|:------|
-| KU Poll and Survey Creators | - Query preferences or opinions of the KU community members through creating polls and surveys. |
+| KU Poll and Survey Creators (KU Users) | - Query preferences or opinions of the KU community members through creating polls and surveys. |
 || - View the responses to the publicly available polls and surveys and the polls and surveys they have created. |
-| KU Poll and Survey Participants | - Participate in KU polls and surveys by responding. |
+| KU Poll and Survey Participants (KU Users) | - Participate in KU polls and surveys by responding. |
 || - View the responses to the publicly available polls and surveys and the polls and surveys they have participated in. |
 | Non-KU Users| - View the responses to the publicly available polls and surveys. |
 
