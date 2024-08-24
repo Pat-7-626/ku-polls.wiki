@@ -1,3 +1,5 @@
+***
+
 ##### Author: Pattharamon Dumrongkittikule 6610545472  
 ##### Revised: 25-08-2024
 
@@ -48,21 +50,51 @@ Each iteration has a period of one week, starting on each Monday and ending on e
 ***
 
 # Technology and Tools
-- The application is written in Java using the Play web framework.
-- Bitbucket for source code management, issue tracking, and automated testing.
-- Github Wiki for project documents.
-- Github Project for backlog, task planning, and iteration task boards.
-- Eclipse IDE for coding and running tests.
-- Line mobile app for chatting, ordering coffee and food, playing games.
-
+- The application is written in Python using Django on PyCharm IDE.
+- GitHub Wiki is for project documents.
+- GitHub Project is for backlog, task planning, and iteration task boards.
 
 ***
 
 # Timeline
+|   Week    | Major Work and Features |
+|:---------:|-------------------------|
+|     1     | - Learning the fundamentals of creating a web application using Django. |
+|           | - The UML class diagram of the application is added to Project Wiki. |
+|           | - The application displays a list of recent polls and surveys. |
+|           | - A detail page for each poll and survey displaying questions and lists of choices in the application. |
+|           | - KU-Users can submit a vote on each question in the application. The selection is counted toward the total. |
+|           | - Questions, responses, and vote counts are saved in the database. |
+|     2     | - Applying page styling. |
+|           | - Separate sensitive configuration data from the source code.|
+|           | - Applying a polling period (Optional) setting. |
+|           | - Improved Navigation. Users can navigate between pages without voting or using a browser's back button. |
+|           | - Unit tests and code coverage are run automatically when new code is pushed to GitHub. |
+|     3     | - Adding authentication to vote. Users must authenticate (log in) to submit their choices. |
+|           | - KU Users can view questions and results and change their previous votes. |
+|           | - Non-KU Users can view questions and results, but cannot vote. |
+|     4     | - Creating data fixtures to initialize users and the data.|
+|           | - Ensuring that the application is runnable on different operating systems. |
+|           | - Creating and testing installation instructions. |
+|           | - Reviewing, documenting, and cleaning up all code. |
 
 ***
 
 # Milestones
+| Iteration | Milestone |
+|:---------:|-----------|
+|     1     | - The application displays a list of active poll and survey questions and detail pages with the choices for each question. |
+|           | - KU Users can select and submit a choice (vote) for each available question. |
+|           | - The application shows the accurate total votes for each choice in each question. The results are persistent across app restarts. |
+|           | - A UML diagram recorded in Project Wiki for the domain model. |
+|     2     | - Navigation links allow access to any page without using a browser's back button. |
+|           | - Users can view results without voting. |
+|           | - Sensitive configuration parameters and secrets can be modified without changing the source code. |
+|     3     | - Revised domain class model that includes users and votes owned by each user is recorded on the Project Wiki. |
+|           | - Username-password authentication works. |
+|           | - Users are required to authenticate to vote. |
+|     4     | - The application runs on platforms meeting the software requirements. |
+|           | - The installation includes data to easily create initial user credentials and questions. |
 
 ***
 
