@@ -78,7 +78,7 @@ tyuiop[
 ***
 
 # Alternative Solutions
-There are various free and paid applications for creating and managing polls and surveys as described in the Project Background.
+There are various free and paid applications for creating and managing polls and surveys as described in the [Project Background](https://github.com/Pat-7-626/ku-polls/wiki/Vision-and-Scope#project-background).
 
 ***
 
