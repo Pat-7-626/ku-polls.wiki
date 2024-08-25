@@ -33,7 +33,11 @@ In this iteration, the application displays a list of poll and survey questions 
 ***
 
 # Acceptance Criteria
-
+## 1. Display of Polls and Surveys
+- The application must display a list of active poll and survey questions on the main page in the user interface.
+- Each poll and survey question is displayed with its multiple-choice options.
+- Questions that are not active must not be visible to users.
+2. 
 
 ***
 
