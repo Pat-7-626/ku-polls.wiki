@@ -60,10 +60,9 @@ Each iteration has a period of one week, starting on each Monday and ending on e
 |   Week    | Major Work and Features |
 |:---------:|-------------------------|
 |     1     | - Learning the fundamentals of creating a web application using Django. |
-|           | - The UML class diagram of the application is added to Project Wiki. |
 |           | - The application displays a list of recent polls and surveys. |
 |           | - A detail page for each poll and survey displaying questions and lists of choices in the application. |
-|           | - KU-Users can submit a vote on each question in the application. The selection is counted toward the total. |
+|           | - Any users can submit a vote on each question in the application. The selection is counted toward the total. |
 |           | - Questions, responses, and vote counts are saved in the database. |
 |           | - Applying the start date setting. |
 |     2     | - Applying page styling. |
