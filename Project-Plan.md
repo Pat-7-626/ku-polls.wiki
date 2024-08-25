@@ -87,7 +87,8 @@ Each iteration has a period of one week, starting on each Monday and ending on e
 |     1     | - The application displays a list of active poll and survey questions and detail pages with the choices for each question. |
 |           | - KU Users can select and submit a choice (vote) for each available question. |
 |           | - The application shows the accurate total votes for each choice in each question. The results are persistent across app restarts. |
-|           | - A UML diagram recorded in Project Wiki for the domain model. |
+|           | - Each question has a start date and is visible for users only on or after this date. |
+|           | - Admin can add and change questions and choices through the admin interface. |
 |     2     | - Navigation links allow access to any page without using a browser's back button. |
 |           | - Users can view results without voting. |
 |           | - Sensitive configuration parameters and secrets can be modified without changing the source code. |
