@@ -11,7 +11,7 @@ This product was built to be a web interface designed for creating, managing, re
 
 ***
 
-# Other Pages
+# Links to other docs and info
 
 ### [Vision and Scope](https://github.com/Pat-7-626/ku-polls/wiki/Vision-and-Scope)
 
