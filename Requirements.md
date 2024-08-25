@@ -5,6 +5,8 @@
 
 ***
 
+# The requirements for KU-Polls application
+
 asgiref==3.8.1
 
 Django==5.1
