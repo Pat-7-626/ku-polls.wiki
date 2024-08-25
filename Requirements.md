@@ -1,3 +1,10 @@
+***
+
+##### Author: Pattharamon Dumrongkittikule 6610545472  
+##### Revised: 25-08-2024
+
+***
+
 asgiref==3.8.1
 
 Django==5.1
@@ -7,3 +14,5 @@ python-decouple==3.8
 sqlparse==0.5.1
 
 tzdata==2024.1
+
+***
