@@ -85,7 +85,7 @@ Each iteration has a period of one week, starting on each Monday and ending on e
 | Iteration | Milestone |
 |:---------:|-----------|
 |     1     | - The application displays a list of active poll and survey questions and detail pages with the choices for each question. |
-|           | - KU Users can select and submit a choice (vote) for each available question. |
+|           | - Any users can select and submit a choice (vote) for each available question. |
 |           | - The application shows the accurate total votes for each choice in each question. The results are persistent across app restarts. |
 |           | - Each question has a start date and is visible for users only on or after this date. |
 |           | - Admin can add and change questions and choices through the admin interface. |
