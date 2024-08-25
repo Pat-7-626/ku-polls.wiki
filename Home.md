@@ -1,7 +1,8 @@
 ***
 
 # KU Polls Project
-##### by Pattharamon Dumrongkittikule 6610545472
+##### Author: Pattharamon Dumrongkittikule 6610545472  
+##### Revised: 25-08-2024
 
 ***
 
