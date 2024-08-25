@@ -50,7 +50,7 @@ Each iteration has a period of one week, starting on each Monday and ending on e
 ***
 
 # Technology and Tools
-- The application is written in Python using Django on PyCharm IDE.
+- The application is written in Python, HTML, and CSS using Django on PyCharm IDE.
 - GitHub Wiki is for project documents.
 - GitHub Project is for backlog, task planning, and iteration task boards.
 
