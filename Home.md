@@ -13,13 +13,13 @@ This product was built to be a web application designed for creating, managing, 
 
 # Links to other docs and info
 
-### [Vision and Scope](https://github.com/Pat-7-626/ku-polls/wiki/Vision-and-Scope)
+### [Vision and Scope](../../wiki/Vision-and-Scope)
 
-### [Requirements](https://github.com/Pat-7-626/ku-polls/wiki/Requirements)
+### [Requirements](../../wiki/Requirements)
 
-### [Project Plan](https://github.com/Pat-7-626/ku-polls/wiki/Project-Plan)
+### [Project Plan](../../wiki/Project-Plan)
 
 ## Iterations
-- [Iteration 1 Plan](https://github.com/Pat-7-626/ku-polls/wiki/Iteration-1-Plan)
+- [Iteration 1 Plan](../../wiki/Iteration-1-Plan)
 
 ***
