@@ -15,11 +15,11 @@ This product was built to be a web application designed for creating, managing, 
 
 ### [[Vision and Scope]]
 
-### [Requirements](../../wiki/Requirements)
+### [[Requirements]]
 
-### [Project Plan](../../wiki/Project-Plan)
+### [[Project Plan]]
 
 ## Iterations
-- [Iteration 1 Plan](../../wiki/Iteration-1-Plan)
+- [[Iteration 1 Plan]]
 
 ***
