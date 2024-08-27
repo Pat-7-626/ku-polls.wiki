@@ -13,7 +13,7 @@ This product was built to be a web application designed for creating, managing, 
 
 # Links to other docs and info
 
-### [Vision and Scope](../../wiki/Vision-and-Scope)
+### [[Vision and Scope]]
 
 ### [Requirements](../../wiki/Requirements)
 
