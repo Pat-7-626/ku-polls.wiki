@@ -1,16 +1,16 @@
-***
+---
 
 ##### Author: Pattharamon Dumrongkittikule 6610545472  
 ##### Revised: 25-08-2024
 
-***
+---
 
 # Goal
 Iteration 1 is to build a web application designed for creating, managing, responding to, and seeing the results of polls and surveys, exclusively for the KU community.
 
 In this iteration, the application displays a list of poll and survey questions with multiple choices, each poll and survey question has a start date and is visible only on or after this date, questions and choices can be added or changed using the admin interface, users can select a question and select "vote" for a choice, users can see the total votes for each choice in a question, and the vote is added to the total for that choice.
 
-***
+---
 
 # Milestone
 | Iteration | Milestone |
@@ -21,7 +21,7 @@ In this iteration, the application displays a list of poll and survey questions 
 |           | - Each question has a start date and is visible for users only on or after this date. |
 |           | - Admin can add and change questions and choices through the admin interface. |
 
-***
+---
 
 # Features
 1. The application displays a list of poll and survey questions with multiple choices.
@@ -30,7 +30,7 @@ In this iteration, the application displays a list of poll and survey questions 
 4. Each poll and survey question has a start date and is visible only on or after this date.
 5. Questions and choices can be added or changed using the admin interface.
 
-***
+---
 
 # Acceptance Criteria
 ## 1. Users Interface
@@ -53,5 +53,4 @@ In this iteration, the application displays a list of poll and survey questions 
 ## 3. Error Handling
 - The application must handle and display user-friendly error messages for invalid actions, such as creating a question without setting a start date.
 
-***
-
+---
