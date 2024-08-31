@@ -32,33 +32,39 @@ In this iteration, the application displays the end date of each question, the p
 ---
 
 # Features
-1. The application displays a list of poll and survey questions with multiple choices.
-2. Users can select a question and select "vote" for a choice. The vote is added to the total for that choice.
-3. Users can see the total votes for each choice in a question.
-4. Each poll and survey question has a start date and is visible only on or after this date.
-5. Questions and choices can be added or changed using the admin interface.
+1. The default start date is the current date and time.
+2. The application has an end date, if it is null, then voting is allowed anytime after the start date.
+3. Users can not vote for questions that are not opened yet or have already ended.
+4. Users can click 'Back to List of Polls' and 'Results'.
+5. The application's appearance has been improved.
 
 ---
 
 # Acceptance Criteria
-## 1. Users Interface
-### 1. Display of Polls and Surveys
-- The application must display a list of active poll and survey questions on the main page in Users Interface.
-- Each poll and survey question is displayed with its multiple-choice options.
-- Questions that are not active must not be visible to users.
+## 1. The polling period setting.
+- The application displays the end date of each question.
+- If the end date is null, voting is allowed anytime after the start date.
+- The start date has a default start date, which is the current date and time.
 
-### 2. Voting System
-- Users must be able to select a question from the list and view its detail page with available choices.
-- Users must be able to vote for any choice in the question.
-- Upon submitting a vote, the total count for the selected choice must be updated and visible to the user immediately.
-- Users should not be able to vote more than once for the same question.
+## 2. Voting System
+- 'is_published' returns True if the current date-time is on or after the question’s start date, use a local date/time.
+- 'can_vote' returns True if voting is allowed for this question.
+- Users can not vote for questions that are not opened yet or have already ended.
+- Having unit tests for 'can_vote' and 'is_published'.
+- If an unallowed voting poll detail page is navigated, redirect to the polls index and show an error message on the index page.
 
-## 2. Admin Interface
-- Admin Interface must allow administrators to add new poll and survey questions.
-- Administrators must be able to modify existing questions and their choices.
-- The admin interface must support setting and updating the start date for questions.
+## 3. Navigation Improvements
+- The website's base URL goes to the polls index page.
+- 'Back to List of Polls' link on the polls detail page and voting results page.
+- 'Vote again' link removal.
+- 'Results' link for each question on the polls index page and the poll detail page.
 
-## 3. Error Handling
-- The application must handle and display user-friendly error messages for invalid actions, such as creating a question without setting a start date.
+## 4. The Appearance's Improvements
+- Make the choice text and votes line up in columns (use a table or CSS).
+- Remove the bullets.
+- Remove the word 'votes' after the count.
+
+## 5. Externalize configuration data
+- Add python-decouple to the project.
 
 ---
