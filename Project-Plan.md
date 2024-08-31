@@ -67,9 +67,9 @@ Each iteration has a period of one week, starting on each Monday and ending on e
 |           | - Applying the start date setting. |
 |     2     | - Applying page styling. |
 |           | - Separate sensitive configuration data from the source code.|
-|           | - Applying the polling period (Optional) setting. |
-|           | - Improved Navigation. Users can navigate between pages without voting or using a browser's back button. |
-|           | - Unit tests and code coverage are run automatically when new code is pushed to GitHub. |
+|           | - The improved polling period setting. |
+|           | - The improved Navigation. Users can navigate between pages without voting or using a browser's back button. |
+|           | - Unit tests for 'can_vote' and 'is_published'. |
 |     3     | - Adding authentication to vote. Users must authenticate (log in) to submit their choices. |
 |           | - KU Users can view questions and results and change their previous votes. |
 |           | - Non-KU Users can view questions and results, but cannot vote. |
@@ -85,13 +85,22 @@ Each iteration has a period of one week, starting on each Monday and ending on e
 |:---------:|-----------|
 |     1     | - The application displays a list of active poll and survey questions and detail pages with the choices for each question. |
 |           | - Any users can select and submit a choice (vote) for each available question. |
-|           | - The application shows the accurate total votes for each choice in each question. The results are persistent across app restarts. |
+|           | - The application shows the total votes for each choice in each question accurately. The results are persistent across app restarts. |
 |           | - Each question has a start date and is visible for users only on or after this date. |
 |           | - Admin can add and change questions and choices through the admin interface. |
-|     2     | - Navigation links allow access to any page without using a browser's back button. |
-|           | - Users can view results without voting. |
-|           | - Sensitive configuration parameters and secrets can be modified without changing the source code. |
-|           | - The polling period setting works. |
+|     2     | - The application displays the end date of each question. |
+|           | - If the end date is null, voting is allowed anytime after the start date. |
+|           | - The start date has a default start date, which is the current date and time. |
+|           | - 'is_published' returns True if the current date-time is on or after the question’s start date, use a local date/time. |
+|           | - 'can_vote' returns True if voting is allowed for this question. |
+|           | - Unit tests for 'can_vote' and 'is_published'. |
+|           | - If an unallowed voting poll detail page is navigated, redirect to the polls index and show an error message on the index page. |
+|           | - The website's base URL goes to the polls index page. |
+|           | - 'Back to List of Polls' link on the polls detail page and voting results page. |
+|           | - 'Vote again' link removal. |
+|           | - 'Results' link for each question on the polls index page and the poll detail page. |
+|           | - the appearance's improvements. |
+|           | - Externalizing configuration data in settings.py. |
 |     3     | - Revised domain class model that includes users and votes owned by each user is recorded on the Project Wiki. |
 |           | - Username-password authentication works. |
 |           | - Users are required to authenticate to vote. |
