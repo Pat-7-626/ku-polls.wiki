@@ -15,23 +15,27 @@ In this iteration, users must authenticate to submit a vote or change their vote
 # Milestone
 | Iteration | Milestone |
 |:---------:|-----------|
-|     3     | - Every user must authenticate to be able to submit a vote or change their votes. |
-|           | - Each authenticated user gets only one vote per poll. |
-|           | - An authenticated user can change their vote on the poll during the voting period, the new vote replaces the old vote. |
-|           | - If an authenticated user selects a poll they have already voted on, the list of choices shows which choice they previously selected. |
+|     3     | - The revised domain class model that includes users and votes owned by each user is recorded on the Project Wiki. |
+|           | - The application only allows authenticated users to vote and change their votes. |
+|           | - Each authenticated user can only get one vote per poll. |
+|           | - An authenticated user can change their vote on the poll during the voting period, and the new vote must replace the old vote. |
+|           | - If an authenticated user selects a poll they have already voted on, the list of choices must show their previously selected. |
 |           | - When an authenticated user submits a vote, there is a visual confirmation of their vote. |
 |           | - Every user can login and logout. |
-|           | - A link for login or logout is shown on all web pages. |
+|           | - On all web pages, a link for login or logout must be shown. |
 |           | - Log important events: login, logout, failed login, and submitting a vote. |
 
 ---
 
 # Features
-1. The application displays a list of poll and survey questions with multiple choices.
-2. Users can select a question and select "vote" for a choice. The vote is added to the total for that choice.
-3. Users can see the total votes for each choice in a question.
-4. Each poll and survey question has a start date and is visible only on or after this date.
-5. Questions and choices can be added or changed using the admin interface.
+1. Every user must authenticate to be able to submit a vote or change their votes.
+2. Each authenticated user gets only one vote per poll.
+3. An authenticated user can change their vote on the poll during the voting period, the new vote replaces the old vote.
+4. If an authenticated user selects a poll they have already voted on, the list of choices shows which choice they previously selected.
+5. When an authenticated user submits a vote, there is a visual confirmation of their vote.
+6. Every user can login and logout.
+7. A link for login or logout is shown on all web pages.
+8. Log important events: login, logout, failed login, and submitting a vote.
 
 ---
 
