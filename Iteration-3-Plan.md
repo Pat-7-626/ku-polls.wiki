@@ -51,7 +51,7 @@ In this iteration, users must authenticate to submit a vote or change their vote
 - If an authenticated user selects a poll they have already voted on, the list of choices shows which choice they previously selected.
 - When an authenticated user submits a vote, there is a visual confirmation of their vote.
 
-## 3. Error Handling
-- The application must handle and display user-friendly error messages for invalid actions, such as creating a question without setting a start date.
+## 3. Logging
+- Log important events: login, logout, failed login, and submitting a vote.
 
 ---
