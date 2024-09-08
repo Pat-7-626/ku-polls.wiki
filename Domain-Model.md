@@ -15,4 +15,4 @@ Vote represents the relationship between Choice and User, each Vote has one User
 ```python
 def votes(choice: Choice) -> int:
     """Return the total number of votes for a choice."""
-    return self.objects.filter(choice=choice).count()
+    return Vote.objects.filter(choice=choice).count()
