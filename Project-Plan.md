@@ -101,9 +101,15 @@ Each iteration has a period of one week, starting on each Monday and ending on e
 |           | - 'Results' link for each question on the polls index page and the poll detail page. |
 |           | - the appearance's improvements. |
 |           | - Externalizing configuration data in settings.py. |
-|     3     | - Revised domain class model that includes users and votes owned by each user is recorded on the Project Wiki. |
-|           | - Username-password authentication works. |
-|           | - Users are required to authenticate to vote. |
+|     3     | - The revised domain class model that includes users and votes owned by each user is recorded on the Project Wiki. |
+|           | - Every user must authenticate to be able to submit a vote or change their votes. |
+|           | - Each authenticated user gets only one vote per poll. |
+|           | - An authenticated user can change their vote on the poll during the voting period, the new vote replaces the old vote. |
+|           | - If an authenticated user selects a poll they have already voted on, the list of choices shows which choice they previously selected. |
+|           | - When an authenticated user submits a vote, there is a visual confirmation of their vote. |
+|           | - Every user can login and logout. |
+|           | - A link for login or logout is shown on all web pages. |
+|           | - Log important events: login, logout, failed login, and submitting a vote. |
 |     4     | - The application runs on platforms meeting the software requirements. |
 |           | - The installation includes data to easily create initial user credentials and questions. |
 
