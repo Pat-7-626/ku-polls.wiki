@@ -70,7 +70,7 @@ Each iteration has a period of one week, starting on each Monday and ending on e
 |           | - The improved polling period setting. |
 |           | - The improved Navigation. Users can navigate between pages without voting or using a browser's back button. |
 |           | - Unit tests for 'can_vote' and 'is_published'. |
-|     3     | - Adding authentication to vote. Users must authenticate (log in) to submit their choices. |
+|     3     | - Adding authentication to vote (login, logout, and signin). Users must authenticate (login) to submit their choices. |
 |           | - KU Users can view questions and results and change their previous votes. |
 |           | - Non-KU Users can view questions and results, but cannot vote. |
 |     4     | - Creating data fixtures to initialize users and the data.|
@@ -107,7 +107,7 @@ Each iteration has a period of one week, starting on each Monday and ending on e
 |           | - An authenticated user can change their vote on the poll during the voting period, and the new vote must replace the old vote. |
 |           | - If an authenticated user selects a poll they have already voted on, the list of choices must show their previously selected. |
 |           | - When an authenticated user submits a vote, there is a visual confirmation of their vote. |
-|           | - Every user can login and logout. |
+|           | - Every user can login, logout, and signin. |
 |           | - On all web pages, a link for login or logout must be shown. |
 |           | - Log important events: login, logout, failed login, and submitting a vote. |
 |     4     | - The application runs on platforms meeting the software requirements. |
