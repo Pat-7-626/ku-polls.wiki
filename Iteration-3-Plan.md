@@ -8,18 +8,21 @@
 # Goal
 Iteration 3 is to build a web application designed for creating, managing, responding to, and seeing the results of polls and surveys, exclusively for the KU community.
 
-In this iteration, the application displays a list of poll and survey questions with multiple choices, each poll and survey question has a start date and is visible only on or after this date, questions and choices can be added or changed using the admin interface, users can select a question and select "vote" for a choice, users can see the total votes for each choice in a question, and the vote is added to the total for that choice.
+In this iteration, users must authenticate to submit a vote or change their votes, each authenticated user gets only one vote per poll and can only change their vote during the voting period (the new vote will replace the old vote), the application shows a visual confirmation of which choice is previously selected when voting and changing the vote, users can login and logout, and a link for login or logout is shown on all web pages.
 
 ---
 
 # Milestone
 | Iteration | Milestone |
 |:---------:|-----------|
-|     3     | - The application displays a list of active poll and survey questions and detail pages with the choices for each question. |
-|           | - Any users can select and submit a choice (vote) for each available question. |
-|           | - The application shows the accurate total votes for each choice in each question. The results are persistent across app restarts. |
-|           | - Each question has a start date and is visible for users only on or after this date. |
-|           | - Admin can add and change questions and choices through the admin interface. |
+|     3     | - Every user must authenticate to be able to submit a vote or change their votes. |
+|           | - Each authenticated user gets only one vote per poll. |
+|           | - An authenticated user can change their vote on the poll during the voting period, the new vote replaces the old vote. |
+|           | - If an authenticated user selects a poll they have already voted on, the list of choices shows which choice they previously selected. |
+|           | - When an authenticated user submits a vote, there is a visual confirmation of their vote. |
+|           | - Every user can login and logout. |
+|           | - A link for login or logout is shown on all web pages. |
+|           | - Log important events: login, logout, failed login, and submitting a vote. |
 
 ---
 
