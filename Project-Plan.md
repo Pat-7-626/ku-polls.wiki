@@ -117,6 +117,7 @@ Each iteration has a period of one week, starting on each Monday and ending on e
 |           | - Review and revise all of the questions as needed. |
 |           | - Review and revise README.md as needed. |
 |           | - Installation.md containing instructions for how to install and configure this application. |
+|           | - Test the installation instructions. |
 |           | - Using flake8 (with flake8-docstrings) to find and fix coding issues, incorrect docstrings, and unused imports. |
 |           | - Create Data Fixtures (Data for Questions and Choices only, Data for Votes, The auth.user data in a file data/users.json). |
 |           | - Create a “Release Candidate” Tag and Request Peer Review. |
