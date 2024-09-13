@@ -118,7 +118,7 @@ Each iteration has a period of one week, starting on each Monday and ending on e
 |           | - Review and revise README.md as needed. |
 |           | - Installation.md containing instructions for how to install and configure this application. |
 |           | - Using flake8 (with flake8-docstrings) to find and fix coding issues, incorrect docstrings, and unused imports. |
-|           | - Create Data Fixtures (Data for Questions and Choices only, Data for Votes, The auth.user data in a file data/users.json. |
+|           | - Create Data Fixtures (Data for Questions and Choices only, Data for Votes, The auth.user data in a file data/users.json). |
 |           | - Create a “Release Candidate” Tag and Request Peer Review. |
 |           | - Resolve & Close All Issues of the application. |
 |           | - Create a Release 1.0.0 and Tag on GitHub. |
