@@ -73,7 +73,8 @@ Each iteration has a period of one week, starting on each Monday and ending on e
 |     3     | - Adding authentication to vote (login, logout, and signin). Users must authenticate (login) to submit their choices. |
 |           | - KU Users can view questions and results and change their previous votes. |
 |           | - Non-KU Users can view questions and results, but cannot vote. |
-|     4     | - Creating data fixtures to initialize users and the data.|
+|     4     | - List of polls displays all published polls, and questions are sorted by date from the newest to the oldest. |
+|           | - Creating data fixtures to initialize users and the data.|
 |           | - Ensuring that the application is runnable on different operating systems. |
 |           | - Creating and testing installation instructions. |
 |           | - Reviewing, documenting, and cleaning up all code. |
@@ -110,8 +111,17 @@ Each iteration has a period of one week, starting on each Monday and ending on e
 |           | - Every user can login, logout, and signin. |
 |           | - On all web pages, a link for login or logout must be shown. |
 |           | - Log important events: login, logout, failed login, and submitting a vote. |
-|     4     | - The application runs on platforms meeting the software requirements. |
-|           | - The installation includes data to easily create initial user credentials and questions. |
+|     4     | - List of polls displays all published polls, not just the newest polls. |
+|           | - All questions are sorted by date, from the newest to the oldest. |
+|           | - Create a GitHub Action to automatically run unit tests, and include a status badge in README.md after the title line. |
+|           | - Review and revise all of the questions as needed. |
+|           | - Review and revise README.md as needed. |
+|           | - Installation.md containing instructions for how to install and configure this application. |
+|           | - Using flake8 (with flake8-docstrings) to find and fix coding issues, incorrect docstrings, and unused imports. |
+|           | - Create Data Fixtures (Data for Questions and Choices only, Data for Votes, The auth.user data in a file data/users.json. |
+|           | - Create a “Release Candidate” Tag and Request Peer Review. |
+|           | - Resolve & Close All Issues of the application. |
+|           | - Create a Release 1.0.0 and Tag on GitHub. |
 
 ***
 
