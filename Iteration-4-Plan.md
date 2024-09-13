@@ -21,11 +21,12 @@ In this iteration,
 |           | - Review and revise all of the questions as needed. |
 |           | - Review and revise README.md as needed. |
 |           | - Installation.md containing instructions for how to install and configure this application. |
+|           | - Test the installation instructions. |
 |           | - Using flake8 (with flake8-docstrings) to find and fix coding issues, incorrect docstrings, and unused imports. |
-|           | - Create Data Fixtures (Data for Question and Choices only, Data for Votes, The auth.user data in a file data/users.json. |
+|           | - Create Data Fixtures (Data for Questions and Choices only, Data for Votes, The auth.user data in a file data/users.json). |
 |           | - Create a “Release Candidate” Tag and Request Peer Review. |
 |           | - Resolve & Close All Issues of the application. |
-|           | - Create a Release 1.0.0 and Tag on Github. |
+|           | - Create a Release 1.0.0 and Tag on GitHub. |
 
 ---
 
@@ -40,14 +41,20 @@ In this iteration,
 - List of polls displays all published polls.
 - All questions are sorted by date, from the newest to the oldest.
 
-## 2. Voting
-- Every user must authenticate to be able to submit a vote or change their votes.
-- Each authenticated user gets only one vote per poll.
-- An authenticated user can change their vote on the poll during the voting period, the new vote replaces the old vote.
-- If an authenticated user selects a poll they have already voted on, the list of choices shows which choice they previously selected.
-- When an authenticated user submits a vote, there is a visual confirmation of their vote.
+## 2. Data Fixtures
+- Create Data Fixtures (Data for Questions and Choices only, Data for Votes, The auth.user data in a file data/users.json).
 
-## 3. Logging
-- Log important events: login, logout, failed login, and submitting a vote.
+## 3. Application Running.
+- Create a GitHub Action to automatically run unit tests, and include a status badge in README.md after the title line.
+- Installation.md containing instructions for how to install and configure this application.
+- Test the installation instructions.
+
+## 4. Reviewing, documenting, and cleaning up code
+- Review and revise all of the questions as needed.
+- Review and revise README.md as needed.
+- Using flake8 (with flake8-docstrings) to find and fix coding issues, incorrect docstrings, and unused imports.
+- Create a “Release Candidate” Tag and Request Peer Review.
+- Resolve & Close All Issues of the application.
+- Create a Release 1.0.0 and Tag on GitHub.
 
 ---
